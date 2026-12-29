@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital Love Letter with Envelope &amp; Photos – Free HTML Template</title>
+<meta name="description" content="Create an online love letter: a wax-sealed envelope, a handwritten-style letter, a photo scrapbook and reasons I love you notes. Free, customizable romantic website template for your girlfriend or boyfriend.">
+<meta name="keywords" content="digital love letter, online love letter, love letter website, reasons i love you, romantic website template, html gift, photo scrapbook, gift for girlfriend, anniversary, valentines day">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ziadelhabashy.github.io/love-letter-template/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Digital Love Letter with Envelope &amp; Photos – Free HTML Template">
+<meta property="og:description" content="Create an online love letter: a wax-sealed envelope, a handwritten-style letter, a photo scrapbook and reasons I love you notes. Free, customizable romantic website template for your girlfriend or boyfriend.">
+<meta property="og:url" content="https://ziadelhabashy.github.io/love-letter-template/">
+<meta property="og:image" content="https://ziadelhabashy.github.io/love-letter-template/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Digital Love Letter with Envelope &amp; Photos – Free HTML Template">
+<meta name="twitter:description" content="Create an online love letter: a wax-sealed envelope, a handwritten-style letter, a photo scrapbook and reasons I love you notes. Free, customizable romantic website template for your girlfriend or boyfriend.">
+<meta name="twitter:image" content="https://ziadelhabashy.github.io/love-letter-template/preview.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Digital Love Letter with Envelope & Photos \u2013 Free HTML Template", "description": "Create an online love letter: a wax-sealed envelope, a handwritten-style letter, a photo scrapbook and reasons I love you notes. Free, customizable romantic website template for your girlfriend or boyfriend.", "url": "https://ziadelhabashy.github.io/love-letter-template/", "image": "https://ziadelhabashy.github.io/love-letter-template/preview.png", "keywords": "digital love letter, online love letter, love letter website, reasons i love you, romantic website template, html gift, photo scrapbook, gift for girlfriend, anniversary, valentines day", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Ziad El-Habashy", "url": "https://github.com/ziadelhabashy"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--wine:#4b0f17;--wine2:#6a1520;--deep:#2a070c;--gold:#e2b878;--gold2:#b8873e;--cream:#efe5d1;--ink:#3b2a24;--red:#9c1c2c}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color:var(--gold);font:17px/1.55 "Cormorant Garamond",Georgia,serif;overflow:hidden;
+background:
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .28 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 0 0 0 0 0 .02 0 0 0 .55 -.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E"),
+ radial-gradient(120% 90% at 50% 40%,var(--wine2),var(--wine) 55%,var(--deep));
+background-color:var(--wine)}
+.gold{background:linear-gradient(180deg,#f6dfab,#d7a85e 60%,#a9792f);-webkit-background-clip:text;background-clip:text;color:transparent}
+button{font:inherit;cursor:pointer}
+button:focus-visible,label:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+
+/* scenes */
+.scene{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px 96px;
+ opacity:0;visibility:hidden;transform:translateY(16px) scale(.98);transition:opacity .8s,transform .8s,visibility 0s .8s;overflow-y:auto}
+.scene.on{opacity:1;visibility:visible;transform:none;transition:opacity .8s,transform .8s}
+#s0{padding-bottom:24px}
+
+/* envelope */
+h1{font-weight:400;font-size:clamp(46px,13vw,68px);line-height:1.05;margin:0 0 9vh;letter-spacing:.5px}
+.stage{perspective:1100px}
+.env{position:relative;width:min(84vw,380px);aspect-ratio:1.5;cursor:pointer;filter:drop-shadow(0 18px 28px rgba(0,0,0,.45))}
+.env>*{position:absolute}
+.back{inset:0;border-radius:6px;background:linear-gradient(160deg,#701824,#561019)}
+.peek{left:6%;right:6%;top:7%;bottom:8%;z-index:2;background:var(--cream);border-radius:3px;display:grid;place-items:center;
+ font:italic 500 22px "Cormorant Garamond",serif;color:var(--red);transition:transform 1s cubic-bezier(.3,.7,.3,1)}
+.pocket{inset:0;z-index:3}
+.flap{top:0;left:0;width:100%;height:62%;z-index:4;transform-origin:top;transition:transform .9s cubic-bezier(.5,0,.3,1)}
+.pocket svg,.flap svg{width:100%;height:100%;display:block}
+.env.open .flap{transform:rotateX(180deg)}
+.env.under .flap{z-index:1}
+.env.rise .peek{transform:translateY(-58%)}
+.seal{left:50%;top:62%;width:24%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:5}
+.half{position:absolute;inset:0;transition:transform 1s cubic-bezier(.4,0,.6,1),opacity 1s}
+.half:first-child{clip-path:polygon(0 0,52% 0,44% 30%,55% 55%,46% 100%,0 100%)}
+.half:last-child{clip-path:polygon(52% 0,100% 0,100% 100%,46% 100%,55% 55%,44% 30%)}
+.half svg{width:100%;height:100%;display:block;filter:drop-shadow(0 3px 4px rgba(0,0,0,.45))}
+.crack .half:first-child{transform:translate(-40%,140%) rotate(-35deg);opacity:0}
+.crack .half:last-child{transform:translate(40%,150%) rotate(30deg);opacity:0}
+.hint{margin-top:7vh;font-style:italic;font-size:18px;opacity:.85;animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.env:not(.open) .seal{animation:beat 2.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:translate(-50%,-50%) scale(1)}12%{transform:translate(-50%,-50%) scale(1.07)}24%{transform:translate(-50%,-50%) scale(1)}}
+
+/* letter */
+.paperwrap{position:relative;width:min(90vw,440px);margin:auto 0}
+.burn{position:absolute;inset:-9px;background:#a9554f;filter:blur(1.2px)}
+.burn2{position:absolute;inset:-4px;background:#d9b59f}
+.paper{position:relative;padding:52px 30px 44px;color:var(--ink);text-align:center;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .22 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E"),var(--cream)}
+.paper h2{font:500 34px/1.1 "Cormorant Garamond",serif;margin:0 0 6px}
+.paper .to{font:32px "Pinyon Script",cursive;color:var(--red);margin:0 0 18px}
+.paper p{margin:0 0 12px;font-size:22px;line-height:1.5}
+.paper .sign{margin-top:22px;font:30px "Pinyon Script",cursive;color:var(--red)}
+.heartseal{position:absolute;width:84px;right:-14px;top:-26px;transform:rotate(14deg);z-index:2;filter:drop-shadow(0 5px 6px rgba(0,0,0,.4))}
+
+/* scrapbook */
+.board{position:relative;width:min(94vw,calc((100dvh - 150px)*.5625),440px);aspect-ratio:9/16;overflow:hidden;border-radius:6px;
+ background:radial-gradient(90% 70% at 30% 40%,#6d1622,#400b12);box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.board>*{position:absolute}
+.ging{top:0;right:0;width:56%;height:100%;
+ background:repeating-linear-gradient(90deg,rgba(120,16,30,.55) 0 14px,transparent 14px 28px),repeating-linear-gradient(0deg,rgba(120,16,30,.55) 0 14px,transparent 14px 28px),#e9dccb}
+.record{left:-26%;top:36%;width:78%;aspect-ratio:1;border-radius:50%;
+ background:repeating-radial-gradient(circle,#5a121b 0 3px,#4a0e16 3px 6px);box-shadow:inset 0 0 40px rgba(0,0,0,.5),0 10px 30px rgba(0,0,0,.4)}
+.film{left:50%;top:2.5%;width:44%;height:86%;background:#3a0910;padding:4%;display:flex;flex-direction:column;gap:3%;box-shadow:0 8px 18px rgba(0,0,0,.45)}
+.slot{position:relative;flex:1;display:grid;place-items:center;background:#c9b8a6 center/cover no-repeat;cursor:pointer;overflow:hidden;
+ color:#6a2a30;font:600 15px "Caveat",cursive;text-align:center;line-height:1.1}
+.film .slot{background-position:center 30%}
+.slot input{position:absolute;width:1px;height:1px;opacity:0}
+.slot.has span{display:none}
+.slot.locked{cursor:default}
+.slot span b{display:block;font-size:26px;line-height:1}
+.tag{left:4%;top:16%;width:46%;transform:rotate(-14deg);background:#efe2cc;padding:4px 10px 6px;z-index:3;
+ font:700 clamp(24px,8.4vw,38px)/.9 "Caveat",cursive;color:#a3142a;box-shadow:0 4px 8px rgba(0,0,0,.35)}
+.tag i{display:block;padding-left:22%;font-style:normal}
+.cam{left:1%;top:45%;width:56%;aspect-ratio:1.55;transform:rotate(-9deg);z-index:4;border-radius:12% / 18%;
+ background:linear-gradient(155deg,#d23040,#8f1020 55%,#5e0a14);box-shadow:0 10px 18px rgba(0,0,0,.5),inset 0 2px 3px rgba(255,255,255,.35)}
+.cam>*{position:absolute}
+.cam .slot{left:6%;top:13%;width:60%;height:74%;border:4px solid #1b0c0e;border-radius:4px;font-size:13px}
+.cam .bump{left:14%;top:-8%;width:26%;height:12%;background:#8f1020;border-radius:6px 6px 0 0}
+.cam .dial{right:7%;top:38%;width:20%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ddd 0 22%,#888 24% 30%,#ccc 32% 60%,#777 62%)}
+.cam .btn{right:13%;width:7%;aspect-ratio:1;border-radius:50%;background:#bbb}
+.strap{left:86%;top:80%;width:9%;height:55%;transform:rotate(28deg);transform-origin:top;border-radius:4px;
+ background:repeating-linear-gradient(45deg,#fff 0 3px,#b01428 3px 6px)}
+.deco{pointer-events:none}
+.hint2{margin-top:14px;font-style:italic;font-size:16px;opacity:.85;text-align:center}
+
+/* reasons */
+.ttl{font-weight:400;font-size:clamp(36px,10vw,52px);line-height:1.05;margin:0 0 6px;text-align:center}
+.sub{font-style:italic;margin:0 0 20px;opacity:.8}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:min(92vw,460px)}
+.note{aspect-ratio:1.45;perspective:800px;background:none;border:0;padding:0}
+.note>div{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.note.flip>div{transform:rotateY(180deg)}
+.note .f,.note .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-items:center;padding:12px;border-radius:3px;
+ box-shadow:0 6px 12px rgba(0,0,0,.35)}
+.note .f{background:#efe2cc;color:var(--red);font:italic 500 18px "Cormorant Garamond",serif}
+.note .f svg{width:30px;display:block;margin:0 auto 4px}
+.note .b{transform:rotateY(180deg);background:var(--cream);color:var(--ink);font:600 26px/1.15 "Caveat",cursive}
+
+/* end */
+.big{font-weight:400;font-size:clamp(48px,14vw,76px);line-height:1;margin:18px 0 0;text-align:center}
+.name{font:clamp(56px,17vw,92px)/1.1 "Pinyon Script",cursive;margin:0 0 26px}
+.endseal{width:110px}
+.again{margin-top:28px;background:none;border:1px solid var(--gold2);color:var(--gold);padding:10px 22px;border-radius:30px;min-height:44px;font-size:18px;font-style:italic}
+.float{position:fixed;bottom:-40px;pointer-events:none;animation:up linear forwards;z-index:0}
+@keyframes up{to{transform:translate(var(--dx),-115vh) rotate(var(--r));opacity:0}}
+
+/* nav */
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:center;gap:18px;padding:14px 16px calc(14px + env(safe-area-inset-bottom));
+ opacity:0;pointer-events:none;transition:opacity .6s;z-index:10}
+nav.on{opacity:1;pointer-events:auto}
+nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold2);background:rgba(42,7,12,.6);color:var(--gold);font-size:22px;line-height:1}
+nav button:disabled{opacity:.25;cursor:default}
+.dots{display:flex;gap:8px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--gold2);opacity:.35;transition:.3s}
+.dots i.on{opacity:1;transform:scale(1.3)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+
+<!-- 1. Envelope -->
+<section class="scene on" id="s0">
+  <h1 class="gold">Open it</h1>
+  <div class="stage">
+    <div class="env" id="env" role="button" tabindex="0" aria-label="Break the seal and open the envelope">
+      <div class="back"></div>
+      <div class="peek">for <span data-k="to">Their name</span></div>
+      <div class="pocket"><svg viewBox="0 0 150 100" preserveAspectRatio="none">
+        <polygon points="0,0 75,58 0,100" fill="#62121c"/>
+        <polygon points="150,0 75,58 150,100" fill="#5d111a"/>
+        <polygon points="0,100 75,50 150,100" fill="#6c1621"/>
+        <polyline points="0,100 75,50 150,100" fill="none" stroke="#4a0c14" stroke-width=".6"/>
+      </svg></div>
+      <div class="flap"><svg viewBox="0 0 150 62" preserveAspectRatio="none">
+        <polygon points="0,0 150,0 75,62" fill="#74192a"/>
+        <polyline points="3,1.5 75,59 147,1.5" fill="none" stroke="#4d0d16" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="0 3.6"/>
+        <polyline points="6,1 75,55.5 144,1" fill="none" stroke="#5a101b" stroke-width="1"/>
+      </svg></div>
+      <div class="seal" id="seal"><div class="half"></div><div class="half"></div></div>
+    </div>
+  </div>
+  <div class="hint">tap the seal</div>
+</section>
+
+<!-- 2. Letter -->
+<section class="scene" id="s1">
+  <div class="paperwrap">
+    <div class="burn" data-tear="4"></div>
+    <div class="burn2" data-tear="3"></div>
+    <article class="paper" data-tear="2.2">
+      <h2 data-k="heading">To my fav person!</h2>
+      <div class="to" data-k="to">Their name</div>
+      <div id="lines"></div>
+      <div class="sign" data-k="from">Your name</div>
+    </article>
+    <svg class="heartseal" id="heartseal" viewBox="0 0 100 92" aria-hidden="true"></svg>
+  </div>
+</section>
+
+<!-- 3. Scrapbook -->
+<section class="scene" id="s2">
+  <div class="board" id="board">
+    <div class="ging"></div>
+    <div class="record"></div>
+    <div class="film">
+      <label class="slot"><input type="file" accept="image/*"><span><b>+</b>tap to add<br>a photo</span></label>
+      <label class="slot"><input type="file" accept="image/*"><span><b>+</b>tap to add<br>a photo</span></label>
+    </div>
+    <div class="tag">Favorite<i>person</i></div>
+    <div class="cam">
+      <div class="bump"></div>
+      <label class="slot"><input type="file" accept="image/*"><span><b>+</b>our photo</span></label>
+      <div class="dial"></div>
+      <div class="btn" style="top:16%"></div>
+      <div class="btn" style="top:76%"></div>
+      <div class="strap"></div>
+    </div>
+    <!-- decorations are added by the script -->
+  </div>
+  <div class="hint2" id="hint2">Tap a frame to add a photo</div>
+</section>
+
+<!-- 4. Reasons -->
+<section class="scene" id="s3">
+  <h2 class="ttl gold">Reasons I love you</h2>
+  <p class="sub">tap each note</p>
+  <div class="notes" id="notes"></div>
+</section>
+
+<!-- 5. End -->
+<section class="scene" id="s4">
+  <svg class="endseal" id="endseal" viewBox="0 0 100 100" aria-hidden="true"></svg>
+  <h2 class="big gold">I love you</h2>
+  <div class="name gold" data-k="to">Their name</div>
+  <div style="font-style:italic;font-size:19px;opacity:.85" data-k="ending">today, tomorrow, and every day after</div>
+  <button class="again" id="again">Read it again</button>
+</section>
+
+<nav id="nav">
+  <button id="prev" aria-label="Previous page">‹</button>
+  <div class="dots" id="dots"></div>
+  <button id="next" aria-label="Next page">›</button>
+</nav>
+
+<script>
+{
+/* ===== EDIT ME ======================================================
+   Change these to personalise the letter. Names and the message can also
+   be set in the link without editing anything, for example:
+   index.html?to=Sara&from=Omar&msg=First%20line%0ASecond%20line
+   (%0A starts a new line; reasons are split with | )            */
+const CONFIG = {
+  to:      "Maisie Lou",            // shown on the envelope, letter and last page
+  from:    "Mark",             // signature at the end of the letter
+  initial: "Mahal",                      // letter on the wax seals ("" = first letter of "to", or a heart while "to" is still a placeholder)
+  heading: "To my fav person!",
+  msg: [                            // one entry per line of the letter
+    "My Love,",
+    "I just want you to know how lucky I am to have you in my life. Thank you for loving me, understanding me, and staying by my side. You make my days brighter, even when things get difficult. I may not be perfect, but I promise to keep choosing you, loving you, and making you happy.",
+    "I love you so much, always and forever."
+  ],
+  ending:  "today, tomorrow, and every day after"
+};
+/* PHOTOS: paste image data URLs here ("data:image/jpeg;base64,...")
+   to bake photos into the page. Leave "" for a tap-to-add frame.
+   Order: 2 frames on the right (top to bottom), then the camera screen. */
+const PHOTOS = ["", "", ""];
+const REASONS = [
+  "you make me happy even on my worst days.",
+  "you make me feel special and appreciated.",
+  "I can be myself whenever I'm with you.",
+  "your smile makes my day better.",
+  "you understand me, even when I can't explain my feelings.",
+  "you never give up on us despite the challenges.",
+  "you make ordinary moments feel extraordinary.",
+  "you're YOU, and I wouldn't want anyone else but you."
+];
+{
+  const q = new URLSearchParams(location.search);
+  for (const k of ['to', 'from', 'initial', 'heading', 'ending']) if (q.has(k)) CONFIG[k] = q.get(k);
+  if (q.has('msg')) CONFIG.msg = q.get('msg').split(/\r?\n/);
+  if (q.has('reasons')) REASONS.splice(0, REASONS.length, ...q.get('reasons').split('|').filter(Boolean));
+  document.querySelectorAll('[data-k]').forEach(el => el.textContent = CONFIG[el.dataset.k]);
+  CONFIG.msg.filter(Boolean).forEach(t => { const p = document.createElement('p'); p.textContent = t; document.getElementById('lines').append(p); });
+  if(!/^\s*(her|his|their|your)\s+name\s*$/i.test(CONFIG.to)) document.title = 'A letter for ' + CONFIG.to;
+}
+const INITIAL = (CONFIG.initial || (/^\s*(her|his|their|your)\s+name\s*$/i.test(CONFIG.to) ? '♥' : CONFIG.to.trim()[0]) || '♥').toUpperCase().replace(/[<>&"]/g, '');
+/* ================================================================== */
+
+const $ = s => document.querySelector(s);
+const scenes = [...document.querySelectorAll('.scene')];
+let cur = 0;
+
+// seeded random so shapes stay the same every visit
+let seed = 11;
+const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+// wax seal blob
+function waxPath(cx, cy, r, bumps, j) {
+  let d = '';
+  const n = 60;
+  for (let i = 0; i <= n; i++) {
+    const a = i / n * Math.PI * 2;
+    const rr = r + Math.sin(a * bumps) * j + (rnd() - .5) * j * .8;
+    d += (i ? 'L' : 'M') + (cx + Math.cos(a) * rr).toFixed(1) + ' ' + (cy + Math.sin(a) * rr).toFixed(1);
+  }
+  return d + 'Z';
+}
+function goldSeal(id) {
+  return `<defs><radialGradient id="g${id}" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#ffe9b3"/><stop offset=".45" stop-color="#e0b064"/><stop offset="1" stop-color="#8f6221"/></radialGradient></defs>
+  <path d="${waxPath(50, 50, 45, 9, 3)}" fill="url(#g${id})"/>
+  <circle cx="50" cy="50" r="31" fill="none" stroke="#a8772f" stroke-width="2.4"/>
+  <circle cx="50" cy="50" r="29" fill="none" stroke="#fff1c8" stroke-width=".8" opacity=".7"/>
+  <text x="50" y="64" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="40" fill="#9a6a26" stroke="#fff0c4" stroke-width=".4">${INITIAL}</text>`;
+}
+const sealSvg = goldSeal('a');
+document.querySelectorAll('.half').forEach((h, i) => h.innerHTML = `<svg viewBox="0 0 100 100">${i ? goldSeal('b') : sealSvg}</svg>`);
+$('#endseal').innerHTML = goldSeal('c');
+
+// heart wax seal on the letter
+$('#heartseal').innerHTML = `<defs><radialGradient id="hr" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#c2505c"/><stop offset=".5" stop-color="#8a2532"/><stop offset="1" stop-color="#4c0c16"/></radialGradient></defs>
+  <path d="M50 88C22 68 4 50 4 30 4 15 15 5 28 5c10 0 17 6 22 14C55 11 62 5 72 5c13 0 24 10 24 25 0 20-18 38-46 58Z" fill="url(#hr)"/>
+  <path d="M50 74C30 60 18 47 18 33c0-8 6-15 14-15 7 0 12 4 18 12 6-8 11-12 18-12 8 0 14 7 14 15 0 14-12 27-32 41Z" fill="none" stroke="#5a1019" stroke-width="2.2" opacity=".8"/>
+  <text x="50" y="56" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="28" fill="#5a1019">${INITIAL}</text>`;
+
+// torn paper edges
+function tear(el, amt) {
+  const pts = [], step = 2.2;
+  const j = () => (rnd() * amt).toFixed(2);
+  for (let x = 0; x <= 100; x += step) pts.push(`${x}% ${j()}%`);
+  for (let y = 0; y <= 100; y += step * .7) pts.push(`${(100 - rnd() * amt * .8).toFixed(2)}% ${y}%`);
+  for (let x = 100; x >= 0; x -= step) pts.push(`${x}% ${(100 - rnd() * amt).toFixed(2)}%`);
+  for (let y = 100; y >= 0; y -= step * .7) pts.push(`${(rnd() * amt * .8).toFixed(2)}% ${y}%`);
+  el.style.clipPath = `polygon(${pts.join(',')})`;
+}
+document.querySelectorAll('[data-tear]').forEach(el => tear(el, +el.dataset.tear));
+
+// scrapbook decorations
+const lips = c => `<svg viewBox="0 0 100 52"><g fill="${c}" opacity=".88"><path d="M2 25C14 11 30 3 42 11q8 4 16 0C70 3 86 11 98 25 80 23 60 27 50 25 40 27 20 23 2 25Z"/><path d="M3 27c18 2 37 4 47 2 10 2 29 0 47-2-12 17-30 24-47 24S15 44 3 27Z"/></g><g stroke="#3a0710" stroke-width=".7" opacity=".5" fill="none"><path d="M20 33q2 8 6 12M35 34q1 9 3 15M65 34q-1 9-3 15M80 33q-2 8-6 12M30 18q2-5 4-7M70 18q-2-5-4-7"/></g></svg>`;
+const star = (c, w) => `<svg viewBox="0 0 100 100"><path d="M50 4l13 31 33 3-25 22 8 33-29-18-29 18 8-33L4 38l33-3Z" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/></svg>`;
+const cherries = `<svg viewBox="0 0 100 100"><path d="M30 62C40 30 55 14 70 6M70 62C68 36 68 20 70 6" stroke="#3d5a1e" stroke-width="3" fill="none"/><circle cx="30" cy="72" r="18" fill="#8e0f1f"/><circle cx="70" cy="72" r="18" fill="#a3142a"/><circle cx="24" cy="66" r="4" fill="#fff" opacity=".5"/><circle cx="64" cy="66" r="4" fill="#fff" opacity=".5"/></svg>`;
+const button = `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#2a1a1a"/><circle cx="50" cy="50" r="34" fill="none" stroke="#4a3434" stroke-width="3"/><g fill="#120808"><circle cx="40" cy="40" r="6"/><circle cx="60" cy="40" r="6"/><circle cx="40" cy="60" r="6"/><circle cx="60" cy="60" r="6"/></g></svg>`;
+const stamp = `<svg viewBox="0 0 100 100"><rect x="4" y="4" width="92" height="92" fill="#efe2cc" stroke="#efe2cc" stroke-width="6" stroke-dasharray="4 4"/><path d="M50 80C28 64 18 52 18 38c0-10 7-17 16-17 7 0 12 4 16 10 4-6 9-10 16-10 9 0 16 7 16 17 0 14-10 26-32 42Z" fill="#b0303e" opacity=".85"/></svg>`;
+const decos = [
+  [lips('#7b0d1d'), 'left:30%;top:3%;width:19%;transform:rotate(-12deg)'],
+  [lips('#8d1324'), 'left:12%;top:36%;width:22%;transform:rotate(14deg);z-index:2'],
+  [lips('#6e0b19'), 'right:0%;bottom:1.5%;width:22%;transform:rotate(-14deg);z-index:5'],
+  [lips('#7b0d1d'), 'left:4%;top:80%;width:17%;transform:rotate(20deg)'],
+  [star('#f0e2c8', 5), 'left:42%;top:21%;width:15%;transform:rotate(-8deg);z-index:3'],
+  [star('#a8434c', 4), 'left:6%;top:6%;width:12%;transform:rotate(18deg)'],
+  [star('#f0e2c8', 5), 'left:38%;top:74%;width:16%;transform:rotate(22deg);z-index:5'],
+  [star('#a8434c', 4), 'left:30%;top:90%;width:9%'],
+  [cherries, 'left:56%;bottom:1%;width:13%;z-index:5'],
+  [button, 'left:16%;top:86%;width:7%'],
+  [button, 'left:48%;top:89.5%;width:8%'],
+  [stamp, 'right:1%;top:0%;width:13%;transform:rotate(8deg);z-index:2'],
+];
+$('#board').insertAdjacentHTML('beforeend', decos.map(([s, st]) => `<div class="deco" style="${st}">${s}</div>`).join(''));
+
+// photo slots: baked-in PHOTOS win, otherwise tap to pick (kept on this device)
+const KEY = 'love-letter-photos';
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) {}
+const slots = [...document.querySelectorAll('.slot')];
+function show(slot, url) { slot.style.backgroundImage = `url("${url}")`; slot.classList.add('has'); }
+function hint() { $('#hint2').style.visibility = slots.every(s => s.classList.contains('has')) ? 'hidden' : 'visible'; }
+slots.forEach((slot, i) => {
+  const input = slot.querySelector('input');
+  if (PHOTOS[i]) { show(slot, PHOTOS[i]); slot.classList.add('locked'); input.disabled = true; return; }
+  if (saved[i]) show(slot, saved[i]);
+  input.addEventListener('change', () => {
+    const f = input.files[0]; if (!f) return;
+    const img = new Image(), src = URL.createObjectURL(f);
+    img.onload = () => {
+      const s = Math.min(1, 1000 / Math.max(img.width, img.height));
+      const c = document.createElement('canvas');
+      c.width = img.width * s; c.height = img.height * s;
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      const url = c.toDataURL('image/jpeg', .82);
+      URL.revokeObjectURL(src);
+      show(slot, url); hint();
+      saved[i] = url;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+    };
+    img.src = src;
+  });
+});
+hint();
+
+// reasons notes
+const heart = '<svg viewBox="0 0 100 92"><path d="M50 88C22 68 4 50 4 30 4 15 15 5 28 5c10 0 17 6 22 14C55 11 62 5 72 5c13 0 24 10 24 25 0 20-18 38-46 58Z" fill="#9c1c2c"/></svg>';
+$('#notes').innerHTML = REASONS.map((r, i) => `<button class="note" style="transform:rotate(${(i % 2 ? 1 : -1) * (1 + i % 3)}deg)" aria-label="Open note ${i + 1}"><div><div class="f"><span>${heart}open me</span></div><div class="b"></div></div></button>`).join('');
+document.querySelectorAll('.note').forEach((n, i) => {
+  n.querySelector('.b').textContent = REASONS[i];
+  n.addEventListener('click', () => n.classList.toggle('flip'));
+});
+
+// navigation
+$('#dots').innerHTML = scenes.slice(1).map(() => '<i></i>').join('');
+function go(n) {
+  n = Math.max(0, Math.min(scenes.length - 1, n));
+  scenes[cur].classList.remove('on');
+  cur = n;
+  scenes[cur].classList.add('on');
+  scenes[cur].scrollTop = 0;
+  $('#nav').classList.toggle('on', cur > 0);
+  $('#prev').disabled = cur <= 1;
+  $('#next').disabled = cur === scenes.length - 1;
+  document.querySelectorAll('.dots i').forEach((d, i) => d.classList.toggle('on', i === cur - 1));
+  if (cur === scenes.length - 1) hearts();
+}
+$('#prev').addEventListener('click', () => go(cur - 1));
+$('#next').addEventListener('click', () => go(cur + 1));
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' && cur > 0) go(cur + 1);
+  if (e.key === 'ArrowLeft' && cur > 1) go(cur - 1);
+});
+let tx = null, ty = 0;
+document.addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+document.addEventListener('touchend', e => {
+  if (tx === null || cur === 0) return;
+  const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+  if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) go(cur + (dx < 0 ? 1 : -1));
+  tx = null;
+});
+
+// opening the envelope
+const env = $('#env');
+let opened = false;
+function openEnv() {
+  if (opened) return; opened = true;
+  $('#seal').classList.add('crack');
+  setTimeout(() => env.classList.add('open'), 450);
+  setTimeout(() => env.classList.add('under'), 900);
+  setTimeout(() => env.classList.add('rise'), 1350);
+  setTimeout(() => go(1), 2600);
+}
+env.addEventListener('click', openEnv);
+env.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openEnv(); } });
+
+$('#again').addEventListener('click', () => {
+  opened = false;
+  env.className = 'env';
+  $('#seal').classList.remove('crack');
+  document.querySelectorAll('.note').forEach(n => n.classList.remove('flip'));
+  go(0);
+});
+
+// floating hearts on the last page
+function hearts() {
+  const cols = ['#e2b878', '#b8303f', '#d98a8f', '#8e1626'];
+  for (let i = 0; i < 26; i++) {
+    const h = document.createElement('div');
+    const sz = 14 + Math.random() * 26;
+    h.className = 'float';
+    h.style.cssText = `left:${Math.random() * 100}vw;width:${sz}px;animation-duration:${6 + Math.random() * 6}s;animation-delay:${Math.random() * 5}s;--dx:${(Math.random() - .5) * 120}px;--r:${(Math.random() - .5) * 90}deg`;
+    h.innerHTML = heart.replace('#9c1c2c', cols[i % 4]);
+    document.body.appendChild(h);
+    setTimeout(() => h.remove(), 13000);
+  }
+}
+}
+</script>
+</body>
+</html>
